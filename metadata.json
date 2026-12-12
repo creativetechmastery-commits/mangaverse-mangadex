@@ -1,0 +1,6 @@
+{
+  "name": "MangaVerse",
+  "description": "Your ultimate destination for reading manga online with latest chapters, trending titles, top rankings, and community discussions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
